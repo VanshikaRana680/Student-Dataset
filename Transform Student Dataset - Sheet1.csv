@@ -1,0 +1,6 @@
+Student_ID,Name,Age,Gender,City,Study_Hours_Per_Day,Attendance_Percent,Sleep_Hours,Previous_Marks,Social_Media_Hours,Final_Marks,Pass_Fail,Grade,Marks_Improvment,Improvement_status,Performance_Category,Study_Level,Attendance_Category,Is_Pass
+S001,Vanshika,18,Female,Meerut,5,92,7,78,1,85,Pass,B,7,Improved,High,High,Excellent,1
+S002,Ananya,19,Female,Delhi,6,95,6,82,2,90,Pass,A,8,Improved,High,High,Excellent,1
+S003,Priya,18,Female,Agra,3,78,8,65,4,68,Pass,D,3,Improved,Average,Medium,Good,1
+S004,Rohan,19,Male,Meerut,2,65,6,55,5,48,Fail,F,-7,Declined,Needs Improvement,Low,Low,0
+S005,Sneha,20,Female,Noida,7,98,7,88,1,94,Pass,A,6,Improved,High,High,Excellent,1
