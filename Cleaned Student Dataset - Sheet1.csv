@@ -1,0 +1,6 @@
+Student_ID,Name,Age,Gender,City,Study_Hours_Per_Day,Attendance_Percent,Sleep_Hours,Previous_Marks,Social_Media_Hours,Final_Marks,Pass_Fail
+S001,Vanshika,18,Female,Meerut,5,92,7,78,1,85,Pass
+S002,Ananya,19,Female,Delhi,6,95,6,82,2,90,Pass
+S003,Priya,18,Female,Agra,3,78,8,65,4,68,Pass
+S004,Rohan,19,Male,Meerut,2,65,6,55,5,48,Fail
+S005,Sneha,20,Female,Noida,7,98,7,88,1,94,Pass
