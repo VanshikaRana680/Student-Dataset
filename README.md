@@ -36,3 +36,10 @@ Is project me 5 students ka data analyze kiya hai.
 - Grade F: 1
 
 **Tools Used:** Google Sheets / MS Excel, Formulas (AVERAGE, COUNTIF, IF)
+## Task 6 - Charts & Graphs
+
+1. Column Chart - Previous Marks vs Final Marks comparison
+2. Line Graph - Marks Improvement Trend (4 students improved, 1 declined)
+3. Pie Chart - Grade Wise Distribution (A: 40%, B: 20%, D: 20%, F: 20%)
+
+Charts se data visually samajhna easy ho jata hai.
