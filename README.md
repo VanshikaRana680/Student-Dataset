@@ -17,3 +17,22 @@ Kya Clean Kiya :
 ## Files
 - Student Dataset - Sheet1.csv - Original dataset
 - Cleaned Student Dataset - Cleaned and final dataset
+# STUDENT DATA ANALYSIS
+
+Is project me 5 students ka data analyze kiya hai.
+
+**Key Findings:**
+- Total Students: 5
+- Average Previous Marks: 73.6
+- Average Final Marks: 77
+- Average Attendance: 85.6%
+- Total Pass: 4, Total Fail: 1
+- Improved: 4 Students, Declined: 1 Student
+
+**Grade Wise Count:**
+- Grade A: 2
+- Grade B: 1
+- Grade D: 1
+- Grade F: 1
+
+**Tools Used:** Google Sheets / MS Excel, Formulas (AVERAGE, COUNTIF, IF)
